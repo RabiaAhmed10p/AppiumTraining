@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <listeners>
+    <listener class-name="org.AppiumFrameWork.AppiumFrameworkDesign.Listeners"/>
+  </listeners>
+  <test thread-count="5" name="Product Catalogue Test(failed)">
+    <classes>
+      <class name="org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge">
+        <methods>
+          <include name="tearDown"/>
+          <include name="fillForm"/>
+          <include name="startService"/>
+          <include name="setUpTest"/>
+          <include name="tearDownSuite"/>
+          <include name="addToCart"/>
+        </methods>
+      </class> <!-- org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge -->
+    </classes>
+  </test> <!-- Product Catalogue Test(failed) -->
+</suite> <!-- Failed suite [Suite] -->

@@ -1,0 +1,154 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="3" passed="3" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-06-08T10:39:29 PKT" name="Suite" finished-at="2026-06-08T10:43:34 PKT" duration-ms="245029">
+    <groups>
+    </groups>
+    <test started-at="2026-06-08T10:39:29 PKT" name="End to end Framework Test" finished-at="2026-06-08T10:42:40 PKT" duration-ms="191245">
+      <class name="org.AppiumFrameWork.AppiumFrameworkDesign.FillForm">
+        <test-method is-config="true" signature="setUpTest(java.lang.reflect.Method)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:39:29 PKT" name="setUpTest" finished-at="2026-06-08T10:40:31 PKT" duration-ms="61776" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void org.AppiumFrameWork.AppiumFrameworkDesign.FillForm.fillForm(java.lang.String,java.lang.String,java.lang.String) throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:40:31 PKT" name="fillForm" data-provider="formData" finished-at="2026-06-08T10:41:06 PKT" duration-ms="35220" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rabia Ahmed]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Aruba]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:41:06 PKT" name="tearDown" finished-at="2026-06-08T10:41:19 PKT" duration-ms="13070" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillForm status=SUCCESS method=FillForm.fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="setUpTest(java.lang.reflect.Method)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:41:19 PKT" name="setUpTest" finished-at="2026-06-08T10:42:06 PKT" duration-ms="46316" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void org.AppiumFrameWork.AppiumFrameworkDesign.FillForm.fillForm(java.lang.String,java.lang.String,java.lang.String) throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:42:06 PKT" name="fillForm" data-provider="formData" finished-at="2026-06-08T10:42:31 PKT" duration-ms="24942" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Hassan Ali]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[male]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Afghanistan]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582]" started-at="2026-06-08T10:42:31 PKT" name="tearDown" finished-at="2026-06-08T10:42:40 PKT" duration-ms="9795" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillForm status=SUCCESS method=FillForm.fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.FillForm@202b0582] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- org.AppiumFrameWork.AppiumFrameworkDesign.FillForm -->
+    </test> <!-- End to end Framework Test -->
+    <test started-at="2026-06-08T10:42:42 PKT" name="Product Catalogue Test" finished-at="2026-06-08T10:43:34 PKT" duration-ms="51958">
+      <class name="org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge">
+        <test-method is-config="true" signature="startService()[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1]" started-at="2026-06-08T10:39:19 PKT" name="startService" finished-at="2026-06-08T10:39:29 PKT" duration-ms="10262" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- startService -->
+        <test-method is-config="true" signature="setUpTest(java.lang.reflect.Method)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1]" started-at="2026-06-08T10:42:42 PKT" name="setUpTest" finished-at="2026-06-08T10:43:03 PKT" duration-ms="20385" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[public void org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge.fillForm(java.lang.String,java.lang.String,java.lang.String) throws java.lang.InterruptedException]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpTest -->
+        <test-method signature="fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1]" started-at="2026-06-08T10:43:03 PKT" name="fillForm" data-provider="singleFormData" finished-at="2026-06-08T10:43:26 PKT" duration-ms="23193" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Rabia Ahmed]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[female]]>
+              </value>
+            </param>
+            <param index="2">
+              <value>
+                <![CDATA[Aruba]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fillForm -->
+        <test-method is-config="true" signature="tearDown(org.testng.ITestResult)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1]" started-at="2026-06-08T10:43:26 PKT" name="tearDown" finished-at="2026-06-08T10:43:34 PKT" duration-ms="8376" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[[TestResult name=fillForm status=SUCCESS method=ProductCatalouge.fillForm(java.lang.String,java.lang.String,java.lang.String)[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1] output={null}]]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="tearDownSuite()[pri:0, instance:org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge@33bc72d1]" started-at="2026-06-08T10:43:34 PKT" name="tearDownSuite" finished-at="2026-06-08T10:43:34 PKT" duration-ms="87" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownSuite -->
+      </class> <!-- org.AppiumFrameWork.AppiumFrameworkDesign.ProductCatalouge -->
+    </test> <!-- Product Catalogue Test -->
+  </suite> <!-- Suite -->
+</testng-results>
